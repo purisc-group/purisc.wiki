@@ -185,7 +185,7 @@ containing two cores each, this was an arbitrary restriction, and the design
 can easily be extended to support any number of cores per compute group, and
 any number of compute groups.
 
-![HLD Diagram](http://imgur.com/4s9gRqo)
+![HLD Diagram](http://i.imgur.com/4s9gRqo.png)
 
 ###Processor Core
 
@@ -224,7 +224,7 @@ controller by specifying the length of each packet and the total length of the
 transmission. Fields labeled with lighter text are part of a standard ethernet
 frame.
 
-![Protocol Header Diagram](http://imgur.com/zbD0Uov)
+![Protocol Header Diagram](http://i.imgur.com/zbD0Uov.png)
 
 The network protocol could be kept very simple because the client phy will see
 every packet sent to it, and because the packets will always be sent in order.
@@ -233,7 +233,7 @@ checking the frame check sequence (FCS), and on the host side by detecting
 missing packets in the sequence or by timing out. A simple transaction using
 our protocol is shown in FIGURE.
 
-![Protocol ARQ Diagram](http://imgur.com/Qa3dxn1)
+![Protocol ARQ Diagram](http://i.imgur.com/Qa3dxn1.png)
 
 ###Client-side IO Controller
 
@@ -278,7 +278,7 @@ host.
 The bootloader and IO flags use reserved regions of memory that should never
 written to during program execution. These regions are shown in FIGURE
 
-![Memory Regions Diagram](http://imgur.com/DlDjy9c)
+![Memory Regions Diagram](http://i.imgur.com/DlDjy9c.png)
 
 ###Memory
 
