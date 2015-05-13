@@ -366,3 +366,14 @@ allowing those values to be set (previously missing). Then the kernel objects
 breaks up the 8 memory blocks (one for each core, but 2 for each compute group)
 and global memory and sends it over ethernet to the Processor. It then waits
 for a response, and returns that to the host program.
+
+##References
+
+[1] David A. Patterson. (2014, August 6). Instruction Sets Should Be Free: The
+Case for RISC V [Online]. Available:
+http://www.eecs.berkeley.edu/Pubs/TechRpts/2014/EECS-2014-146.pdf
+
+[2] David. A. Patterson. (2012). Computer Organization and Design: The Hardware
+/ Software Interface (4th ed.) [Book]
+
+[3] Oleg Mazonka A Simple Multi-Processor Computer Based on Subleq
